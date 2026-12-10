@@ -12,3 +12,7 @@ Changelog for package nav2_virtual_layer
 * Support time-based shape expiration (duration).
 * Add visualization markers support in RViz.
 * Contributors: Sherif Fathey
+
+0.0.2 (2026-12-10)
+------------------
+* Fix license metadata and align licensing information across the package.
